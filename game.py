@@ -1,4 +1,3 @@
-
 import random
 
 print("=" * 40)
